@@ -1,5 +1,4 @@
 **Funcionamiento Escenario 1. Uso inicial:**
-------------
 
 1. Acceder a la carpeta Interfaz_Control
 > cd /Simulador_IC/Herramienta/Interfaz_Control/
