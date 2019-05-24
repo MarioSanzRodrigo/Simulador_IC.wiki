@@ -1,0 +1,8 @@
+- IDS Suricata  [Docker]
+- ElasticSearch [Docker]
+- Logstash      [Docker]
+- Kibana        [Docker]
+- Kali Linux    [Docker]
+- Nginx Server  [Docker]
+- DNP3 Client   [VirtualBox]
+- DNP3 Server   [VirtualBox]
