@@ -8,11 +8,11 @@
 > Iniciar Escenario 3
 4. Introducir contraseña root en la terminal
 
- ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/Escenario2.png)
+ ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/Escenario3.png)
  
 **Visual del escenario 3 a traves del gestor de contenedores**
 
- ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/portainer_escenario2.png)
+ ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/portainer_escenario3.png)
 
 Interfaces Web de los elementos SIEM:
 
