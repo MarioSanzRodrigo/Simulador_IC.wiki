@@ -27,9 +27,15 @@ Suricata IDS:
 > docker exec -it suricata_es3 bash
 
 Simulador DNP3 Client [Windows VirtualBox]
+1. Acceso al interior de máquina virtual
+2. Selección del cliente FreyrSCADA DNP
+ ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/DNP3Client.png)
 
 1. Acceso al interior de máquina virtual
 
 Simulador DNP3 Master [Windows VirtualBox]
-
 1. Acceso al interior de la máquina virtual
+2. Selección del cliente FreyrSCADA DNP
+
+ ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/DNP3_Server.png)
+ ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/DNP3_Server2.png)
