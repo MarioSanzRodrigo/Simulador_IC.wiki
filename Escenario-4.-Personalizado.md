@@ -11,8 +11,6 @@
 
  ![alt text](https://github.com/MarioSanzRodrigo/Simulador_IC/blob/master/Capturas/Escenario4.png)
  
-**Visual del escenario 4 a traves del gestor de contenedores**
-
 Interfaces Web de los elementos SIEM:
 
 - Interfaz Http Kibana http://localhost:5601 \
