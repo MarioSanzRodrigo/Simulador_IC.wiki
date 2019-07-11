@@ -20,5 +20,5 @@ Interfaces Web de los elementos SIEM:
 Suricata IDS:
 
 - Funcionamiento en modo host, escuchando en la interfaz docker creada para la red privada donde se alojan todos los contenedores "br-xxxxxxxxx"
-- Acceso al interior del contenedor suricata_es2
-> docker exec -it suricata_es2 bash
+- Acceso al interior del contenedor suricata
+> docker exec -it suricata bash
